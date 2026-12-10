@@ -1,35 +1,7 @@
-## Hi there 👋
+ <!-- Animated header --> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:101827,50:173B5E,100:2563EB&text=CHANDRAKANT%20KALE&fontColor=FFFFFF&fontSize=46&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Lifelong%20Learner&descAlignY=60&descSize=17&animation=fadeIn" alt="Animated header"/>
 
-<!--
-**chandrakant-kale/chandrakant-kale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<h1 align="center">Hi 👋, I'm Chandrakant Kale</h1>
-
-<h3 align="center">
-Full-Stack Developer • MERN Stack 
-</h3>
-
-<!-- <p align="center">
-  <a href="https://github.com/chandrakantkale">
-    <img src="https://komarev.com/ghpvc/?username=chandrakantkale&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
-</p> -->
-
----
-
-### 👨‍💻 About Me
+###  About Me
 
 I'm a **Full-Stack Developer** focused on building practical and scalable web applications.
 
@@ -42,27 +14,65 @@ I'm a **Full-Stack Developer** focused on building practical and scalable web ap
 
 ---
 
-### 🛠️ Tech Stack
+##  Tech Stack
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45" alt="HTML"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45" alt="CSS"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind CSS"/>
+<div align="center">
 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="45" height="45" alt="Express.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45" alt="PostgreSQL"/>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+<img src="https://skillicons.dev/icons?i=html" width="50" height="50" alt="HTML5"/>
+</a>
+&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+<img src="https://skillicons.dev/icons?i=css" width="50" height="50" alt="CSS3"/>
+</a>
+&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+<img src="https://skillicons.dev/icons?i=javascript" width="50" height="50" alt="JavaScript"/>
+</a>
+&nbsp;
+<a href="https://react.dev/" target="_blank">
+<img src="https://skillicons.dev/icons?i=react" width="50" height="50" alt="React"/>
+</a>
+&nbsp;
+<a href="https://tailwindcss.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=tailwind" width="50" height="50" alt="Tailwind CSS"/>
+</a>
+&nbsp;
+<a href="https://nodejs.org/" target="_blank">
+<img src="https://skillicons.dev/icons?i=nodejs" width="50" height="50" alt="Node.js"/>
+</a>
+&nbsp;
+<a href="https://expressjs.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=express" width="50" height="50" alt="Express.js"/>
+</a>
+&nbsp;
+<a href="https://www.postgresql.org/" target="_blank">
+<img src="https://skillicons.dev/icons?i=postgres" width="50" height="50" alt="PostgreSQL"/>
+</a>
+&nbsp;
+<a href="https://git-scm.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=git" width="50" height="50" alt="Git"/>
+</a>
+&nbsp;
+<a href="https://github.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" width="50" height="50" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://code.visualstudio.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=vscode" width="50" height="50" alt="VS Code"/>
+</a>
+&nbsp;
+<a href="https://www.postman.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=postman" width="50" height="50" alt="Postman"/>
+</a>
 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45" height="45" alt="Postman"/>
-</p>
+</div>
+
 
 ---
 
 
-### 🤝 Connect With Me
+###  Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/chandrakant-kale-50a60b309/" target="_blank">
@@ -80,6 +90,8 @@ I'm a **Full-Stack Developer** focused on building practical and scalable web ap
 
 ---
 
-<p align="center">
-  <i>Build. Learn. Improve. Repeat.</i>
-</p>
+
+### *Build with curiosity. Improve with consistency.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2563EB,50:173B5E,100:101827"/>
+
